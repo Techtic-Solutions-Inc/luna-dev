@@ -1,16 +1,29 @@
 /** luna-spec-codegen: owned-layout */
 // Explicit mock bodies for consumed application-data reads.
-// DEVELOPMENT ONLY: production builds drop the fixtures and ignore the flag.
-// A consumed read has bound scalar fields that valuesFromResponse copies
-// into form controls. Pass `body` through the same unwrap +
-// valuesFromResponse path as a real response. Do not render a second UI.
-// VITE_MOCK_DATA is not an offline switch: auth, mutations, and GETs
-// with no bound fields stay on the real API.
+// DEVELOPMENT ONLY: production builds never load figmaMockReads.fixtures.ts.
 
-/** METHOD + path → HTTP body (same envelope as the live response). */
-export const MOCK_BOUND_READS: Readonly<Record<string, unknown>> = !import.meta.env.PROD
-  ? {}
-  : {};
+const isNonProduction =
+  (typeof import.meta !== "undefined" && import.meta.env && !import.meta.env.PROD) ||
+  (typeof process !== "undefined" &&
+    typeof process.env !== "undefined" &&
+    process.env.NODE_ENV !== "production");
+
+let mockBoundReadsTable: Readonly<Record<string, unknown>> | null = null;
+let mockLoadStarted = false;
+
+function ensureMockFixturesLoaded(): void {
+  if (!isNonProduction || mockLoadStarted) {
+    return;
+  }
+  mockLoadStarted = true;
+  void import("./figmaMockReads.fixtures")
+    .then((mod) => {
+      mockBoundReadsTable = mod.MOCK_BOUND_READS;
+    })
+    .catch(() => {
+      mockBoundReadsTable = {};
+    });
+}
 
 const MOCK_FLAG_ENABLED = new Set(["true", "1", "yes"]);
 const MOCK_FLAG_DISABLED = new Set(["false", "0", "no"]);
@@ -18,8 +31,7 @@ let mockFlagWarned = false;
 
 /** Enabled for true/1/yes after trim and lowercase. Unset and empty stay off. */
 export function mockBoundReadsEnabled(): boolean {
-  // Production builds never serve fixtures, whatever the flag says.
-  if (import.meta.env.PROD) {
+  if (!isNonProduction) {
     return false;
   }
   const raw = import.meta.env.VITE_MOCK_DATA;
@@ -31,6 +43,7 @@ export function mockBoundReadsEnabled(): boolean {
     return false;
   }
   if (MOCK_FLAG_ENABLED.has(normalized)) {
+    ensureMockFixturesLoaded();
     return true;
   }
   if (!mockFlagWarned) {
@@ -63,7 +76,9 @@ export function resolveBoundRead(op: {
   if (op.role !== "read" || op.fields.length === 0 || !mockBoundReadsEnabled()) {
     return { mode: "network" };
   }
-  const body = MOCK_BOUND_READS[`${op.method} ${op.path}`];
+  ensureMockFixturesLoaded();
+  const table = isNonProduction ? (mockBoundReadsTable ?? {}) : {};
+  const body = table[`${op.method} ${op.path}`];
   if (body !== undefined) {
     return { mode: "mock", body };
   }

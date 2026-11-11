@@ -404,9 +404,18 @@ const HOME_NAV_ACTIONS: Readonly<Record<string, string>> = {
   "2241:1732": "sign-up",
   "3321:20568": "sign-in",
   "3654:11567": "sign-up",
+  "2738:13270": "#contact",
 };
 
 function navigateClientRoute(segment: string) {
+  if (segment.startsWith("#")) {
+    const targetId = segment.slice(1);
+    const section = globalThis.document.getElementById(targetId);
+    section?.scrollIntoView({ block: "start" });
+    const firstField = section?.querySelector<HTMLInputElement>('input[data-figma-field="first-name"]');
+    firstField?.focus();
+    return;
+  }
   const path = segment.startsWith("/") ? segment : `/${segment}`;
   globalThis.history.pushState(null, "", path);
   globalThis.dispatchEvent(new PopStateEvent("popstate"));
