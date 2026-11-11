@@ -51,7 +51,7 @@ export function FigmaFrameShell({
     <div
       ref={outerRef}
       id={id}
-      className="w-full overflow-x-hidden min-w-0"
+      className="w-full overflow-hidden min-w-0"
       style={{
         aspectRatio: narrow ? undefined : `${frameWidth} / ${frameHeight}`,
         minHeight: fit !== null ? frameHeight * fit : narrow ? frameHeight : ready ? frameHeight * scale : undefined,

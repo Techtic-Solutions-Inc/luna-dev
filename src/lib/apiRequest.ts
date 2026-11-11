@@ -1,10 +1,12 @@
 /** Typed fetch helper — base URL is origin only; paths include their API prefix. */
 export type ApiError = Error & { status?: number; body?: unknown };
 
+const DEFAULT_API_BASE_URL = "http://127.0.0.1:3000";
+
 export function apiBaseUrl(): string {
   const base = import.meta.env.VITE_API_BASE_URL;
   if (typeof base !== "string" || base.trim() === "") {
-    return "";
+    return DEFAULT_API_BASE_URL;
   }
   return base.trim().replace(/\/$/, "");
 }

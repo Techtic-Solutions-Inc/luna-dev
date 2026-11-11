@@ -20,10 +20,10 @@ export async function submitContractWrite(
   body: JsonBody,
 ): Promise<unknown> {
   if (op.method === 'POST' && op.path === POST_AUTH_LOGIN) {
-    return postAuthLogin(body as LoginRequestBody);
+    return postAuthLogin(body as unknown as LoginRequestBody);
   }
   if (op.method === 'POST' && op.path === POST_SIGNUP) {
-    return postSignup(body as SignupRequestBody);
+    return postSignup(body as unknown as SignupRequestBody);
   }
   return apiRequest(op.method, op.path, body);
 }

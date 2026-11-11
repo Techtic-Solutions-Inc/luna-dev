@@ -65,7 +65,7 @@ export function FigmaFieldError({
       id: figmaFieldErrorId(field),
       role: "alert",
       className: errors[field]
-        ? "mt-[4px] block font-almarai text-[12px] font-[400] leading-[14px] text-[#ff2f2f]"
+        ? "mt-[4px] block font-almarai text-[12px] font-[400] leading-[14px] text-[#FF5630]"
         : "sr-only",
     },
     errors[field] ?? "",

@@ -1,4 +1,5 @@
-import axios, { type AxiosError } from 'axios';
+import axios, { type AxiosError, type InternalAxiosRequestConfig } from 'axios';
+import { clearToken } from '../../hooks/useAuth';
 
 const baseURL = (import.meta.env.VITE_API_BASE_URL ?? 'http://127.0.0.1:3000').replace(/\/+$/, '');
 
@@ -17,6 +18,25 @@ apiClient.interceptors.request.use((config) => {
   }
   return config;
 });
+
+let handlingUnauthorized = false;
+
+apiClient.interceptors.response.use(
+  (response) => response,
+  (error: AxiosError) => {
+    const status = error.response?.status;
+    const config = error.config as (InternalAxiosRequestConfig & { _retry?: boolean }) | undefined;
+    if (status === 401 && config && !config._retry) {
+      config._retry = true;
+      if (!handlingUnauthorized) {
+        handlingUnauthorized = true;
+        clearToken();
+        handlingUnauthorized = false;
+      }
+    }
+    return Promise.reject(error);
+  },
+);
 
 export type ApiClientError = AxiosError<{ message?: string; errors?: Record<string, string[]> }>;
 
