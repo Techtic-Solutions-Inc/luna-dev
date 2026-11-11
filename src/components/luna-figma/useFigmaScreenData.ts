@@ -7,7 +7,6 @@
 import {
   createContext,
   createElement,
-  Fragment,
   useCallback,
   useContext,
   useEffect,
@@ -344,7 +343,10 @@ export function figmaFieldProps(field: string): FigmaFieldBinding {
     return {
       checked: raw === true,
       onChange: (event) => {
-        ctx.setFieldValue(field, event.target.checked);
+        const target = event.target;
+        if (target instanceof HTMLInputElement) {
+          ctx.setFieldValue(field, target.checked);
+        }
       },
       ...a11y,
     };
@@ -390,7 +392,7 @@ export function figmaActionProps(action: string): FigmaActionBinding {
         openFigmaDialog(action);
         return;
       }
-      if (process.env.NODE_ENV !== "production") {
+      if (import.meta.env.DEV) {
         globalThis.console.warn("[luna] action has no behavior yet:", action);
       }
     },
@@ -418,7 +420,7 @@ export function figmaUnresolvedActionProps(actionId: string): FigmaActionBinding
         navigateClientRoute(route);
         return;
       }
-      if (process.env.NODE_ENV !== "production") {
+      if (import.meta.env.DEV) {
         globalThis.console.warn(
           "[luna] unresolved action clicked:",
           actionId,
