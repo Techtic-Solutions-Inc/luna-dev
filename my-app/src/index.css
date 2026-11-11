@@ -1,0 +1,10 @@
+@import "../../src/components/luna-figma/figma-fonts.css";
+@import "../../src/components/luna-figma/figma-theme.css";
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+}
