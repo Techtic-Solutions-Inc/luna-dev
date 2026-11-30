@@ -257,7 +257,7 @@ export function FigmaScreenDataProvider({
   routePath?: string;
   children?: ReactNode;
 }) {
-  const screen = useScreenData(routePath);
+  const screen = useScreenData();
   screenCtxValue = screen;
   useEffect(() => {
     return () => {
@@ -303,7 +303,7 @@ export function useFigmaScreenData(): ScreenContextValue {
   return ctx ?? defaultScreen;
 }
 
-function useScreenData(_routePath?: string): ScreenContextValue {
+function useScreenData(): ScreenContextValue {
   const requestedPage = useFigmaRequestedPage();
   const [iconbutton, setIconbutton] = useState("");
   const [loading, setLoading] = useState(true);
