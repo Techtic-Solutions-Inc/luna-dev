@@ -1,0 +1,1076 @@
+{
+  "actions": {
+    "app:act_018328a332cf": {
+      "action_id": "app:act_018328a332cf",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21269",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_018328a332cf",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_018328a332cf",
+      "source_node_id": "3047:21269"
+    },
+    "app:act_151ac020d029": {
+      "action_id": "app:act_151ac020d029",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21273",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_151ac020d029",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_151ac020d029",
+      "source_node_id": "3047:21273"
+    },
+    "app:act_30e858dae429": {
+      "action_id": "app:act_30e858dae429",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21257",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_30e858dae429",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_30e858dae429",
+      "source_node_id": "3047:21257"
+    },
+    "app:act_448fa75d68ce": {
+      "action_id": "app:act_448fa75d68ce",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21331",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_448fa75d68ce",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_448fa75d68ce",
+      "source_node_id": "3047:21331"
+    },
+    "app:act_471026b3330c": {
+      "action_id": "app:act_471026b3330c",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21296",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_471026b3330c",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_471026b3330c",
+      "source_node_id": "3047:21296"
+    },
+    "app:act_47c7075e50c7": {
+      "action_id": "app:act_47c7075e50c7",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21276",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_47c7075e50c7",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_47c7075e50c7",
+      "source_node_id": "3047:21276"
+    },
+    "app:act_506da96d3adc": {
+      "action_id": "app:act_506da96d3adc",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21261",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_506da96d3adc",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_506da96d3adc",
+      "source_node_id": "3047:21261"
+    },
+    "app:act_53d9b2242dc5": {
+      "action_id": "app:act_53d9b2242dc5",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21327",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_53d9b2242dc5",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_53d9b2242dc5",
+      "source_node_id": "3047:21327"
+    },
+    "app:act_62e93d7fb979": {
+      "action_id": "app:act_62e93d7fb979",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21288",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_62e93d7fb979",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_62e93d7fb979",
+      "source_node_id": "3047:21288"
+    },
+    "app:act_72e3688fae85": {
+      "action_id": "app:act_72e3688fae85",
+      "destination_route": "announcements",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "I3047:21447;1237:2144",
+          "source": "figma"
+        }
+      ],
+      "kind": "navigate",
+      "name": "act_72e3688fae85",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "trigger": "ON_CLICK"
+      },
+      "prototype_action_id": "act_72e3688fae85",
+      "source_node_id": "I3047:21447;1237:2144"
+    },
+    "app:act_a4727ca786c8": {
+      "action_id": "app:act_a4727ca786c8",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21316",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_a4727ca786c8",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_a4727ca786c8",
+      "source_node_id": "3047:21316"
+    },
+    "app:act_aa68f1893a75": {
+      "action_id": "app:act_aa68f1893a75",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21320",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_aa68f1893a75",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_aa68f1893a75",
+      "source_node_id": "3047:21320"
+    },
+    "app:act_aeea55ec8c35": {
+      "action_id": "app:act_aeea55ec8c35",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21323",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_aeea55ec8c35",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_aeea55ec8c35",
+      "source_node_id": "3047:21323"
+    },
+    "app:act_b3f37bb31e94": {
+      "action_id": "app:act_b3f37bb31e94",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21308",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_b3f37bb31e94",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_b3f37bb31e94",
+      "source_node_id": "3047:21308"
+    },
+    "app:act_bc202c5feb39": {
+      "action_id": "app:act_bc202c5feb39",
+      "destination_route": "content-calendar",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "I3047:21447;1589:4732",
+          "source": "figma"
+        }
+      ],
+      "kind": "navigate",
+      "name": "act_bc202c5feb39",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "trigger": "ON_CLICK"
+      },
+      "prototype_action_id": "act_bc202c5feb39",
+      "source_node_id": "I3047:21447;1589:4732"
+    },
+    "app:act_c17f0e0ffe22": {
+      "action_id": "app:act_c17f0e0ffe22",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21304",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_c17f0e0ffe22",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_c17f0e0ffe22",
+      "source_node_id": "3047:21304"
+    },
+    "app:act_c4ac25b47de0": {
+      "action_id": "app:act_c4ac25b47de0",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21265",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_c4ac25b47de0",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_c4ac25b47de0",
+      "source_node_id": "3047:21265"
+    },
+    "app:act_c78f06ef1992": {
+      "action_id": "app:act_c78f06ef1992",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21280",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_c78f06ef1992",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_c78f06ef1992",
+      "source_node_id": "3047:21280"
+    },
+    "app:act_ca05635f87f6": {
+      "action_id": "app:act_ca05635f87f6",
+      "destination_route": "subscription",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "I3047:21447;1237:2170",
+          "source": "figma"
+        }
+      ],
+      "kind": "navigate",
+      "name": "act_ca05635f87f6",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "trigger": "ON_CLICK"
+      },
+      "prototype_action_id": "act_ca05635f87f6",
+      "source_node_id": "I3047:21447;1237:2170"
+    },
+    "app:act_cf6424a04aea": {
+      "action_id": "app:act_cf6424a04aea",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21312",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_cf6424a04aea",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_cf6424a04aea",
+      "source_node_id": "3047:21312"
+    },
+    "app:act_d48d26e4b43b": {
+      "action_id": "app:act_d48d26e4b43b",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21284",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_d48d26e4b43b",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_d48d26e4b43b",
+      "source_node_id": "3047:21284"
+    },
+    "app:act_d907c5e95789": {
+      "action_id": "app:act_d907c5e95789",
+      "destination_route": "ultimate-mind-dashboard",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "I3047:21447;1678:7576",
+          "source": "figma"
+        }
+      ],
+      "kind": "navigate",
+      "name": "act_d907c5e95789",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "trigger": "ON_CLICK"
+      },
+      "prototype_action_id": "act_d907c5e95789",
+      "source_node_id": "I3047:21447;1678:7576"
+    },
+    "app:act_def86b4430df": {
+      "action_id": "app:act_def86b4430df",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21300",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_def86b4430df",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_def86b4430df",
+      "source_node_id": "3047:21300"
+    },
+    "app:act_f0e2f6e099fe": {
+      "action_id": "app:act_f0e2f6e099fe",
+      "evidence": [
+        {
+          "detail": "Prototype reaction preserved as application action",
+          "frame_id": "3047:21237",
+          "node_id": "3047:21292",
+          "source": "figma"
+        }
+      ],
+      "kind": "change_state",
+      "name": "act_f0e2f6e099fe",
+      "page_id": "page:content-library:3047:21237",
+      "parameters": {
+        "destination_node_id": "741:2410",
+        "destination_variant": {
+          "Property 1": "Frame 1618873472"
+        },
+        "trigger": "ON_HOVER"
+      },
+      "prototype_action_id": "act_f0e2f6e099fe",
+      "source_node_id": "3047:21292"
+    }
+  },
+  "application_id": "app",
+  "collections": {
+    "collection:page:content-library:3047:21237:api-v1-health": {
+      "collection_id": "collection:page:content-library:3047:21237:api-v1-health",
+      "evidence": [
+        {
+          "detail": "Collection authorized by read operation; cardinality is not limited to painted Figma nodes",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/health",
+          "source": "api"
+        }
+      ],
+      "page_id": "page:content-library:3047:21237",
+      "query_id": "query:GET:/api/v1/health:3047:21237",
+      "supports_variable_cardinality": true
+    },
+    "collection:page:content-library:3047:21237:api-v1-metrics": {
+      "collection_id": "collection:page:content-library:3047:21237:api-v1-metrics",
+      "evidence": [
+        {
+          "detail": "Collection authorized by read operation; cardinality is not limited to painted Figma nodes",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/metrics",
+          "source": "api"
+        }
+      ],
+      "page_id": "page:content-library:3047:21237",
+      "query_id": "query:GET:/api/v1/metrics:3047:21237",
+      "supports_variable_cardinality": true
+    },
+    "collection:page:content-library:3047:21237:api-v1-real-estate-professional-auth-logout": {
+      "collection_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-auth-logout",
+      "evidence": [
+        {
+          "detail": "Collection authorized by read operation; cardinality is not limited to painted Figma nodes",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/real-estate-professional/auth/logout",
+          "source": "api"
+        }
+      ],
+      "page_id": "page:content-library:3047:21237",
+      "query_id": "query:GET:/api/v1/real-estate-professional/auth/logout:3047:21237",
+      "supports_variable_cardinality": true
+    },
+    "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content": {
+      "collection_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content",
+      "evidence": [
+        {
+          "detail": "Collection authorized by read operation; cardinality is not limited to painted Figma nodes",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/real-estate-professional/content",
+          "source": "api"
+        }
+      ],
+      "page_id": "page:content-library:3047:21237",
+      "query_id": "query:GET:/api/v1/real-estate-professional/content:3047:21237",
+      "supports_variable_cardinality": true
+    },
+    "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content-library-search": {
+      "collection_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content-library-search",
+      "evidence": [
+        {
+          "detail": "Collection authorized by read operation; cardinality is not limited to painted Figma nodes",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/real-estate-professional/content-library/search",
+          "source": "api"
+        }
+      ],
+      "page_id": "page:content-library:3047:21237",
+      "query_id": "query:GET:/api/v1/real-estate-professional/content-library/search:3047:21237",
+      "supports_variable_cardinality": true
+    },
+    "collection:page:content-library:3047:21237:api-v1-real-estate-professional-ultimate-mind-ai-credits": {
+      "collection_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-ultimate-mind-ai-credits",
+      "evidence": [
+        {
+          "detail": "Collection authorized by read operation; cardinality is not limited to painted Figma nodes",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/real-estate-professional/ultimate-mind/ai-credits",
+          "source": "api"
+        }
+      ],
+      "page_id": "page:content-library:3047:21237",
+      "query_id": "query:GET:/api/v1/real-estate-professional/ultimate-mind/ai-credits:3047:21237",
+      "supports_variable_cardinality": true
+    }
+  },
+  "components": {},
+  "diagnostics": [],
+  "dialogs": {},
+  "features": {
+    "feature:content-library": {
+      "evidence": [
+        {
+          "detail": "Feature hint from frame identity",
+          "frame_id": "3047:21237",
+          "source": "figma"
+        }
+      ],
+      "feature_id": "feature:content-library",
+      "name": "Content Library",
+      "page_ids": [
+        "page:content-library:3047:21237"
+      ]
+    }
+  },
+  "forms": {},
+  "ir_kind": "application_frontend",
+  "ir_version": 1,
+  "layout_emit": "legacy_artboard_compatible",
+  "mode": "application_oriented",
+  "mutations": {},
+  "pages": {
+    "page:content-library:3047:21237": {
+      "collection_ids": [
+        "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content",
+        "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content-library-search",
+        "collection:page:content-library:3047:21237:api-v1-real-estate-professional-auth-logout",
+        "collection:page:content-library:3047:21237:api-v1-health",
+        "collection:page:content-library:3047:21237:api-v1-metrics",
+        "collection:page:content-library:3047:21237:api-v1-real-estate-professional-ultimate-mind-ai-credits"
+      ],
+      "evidence": [
+        {
+          "detail": "Compiled from Figma frame",
+          "frame_id": "3047:21237",
+          "source": "figma"
+        },
+        {
+          "detail": "Route `content-library`",
+          "frame_id": "3047:21237",
+          "source": "route_registry"
+        }
+      ],
+      "feature_ids": [
+        "feature:content-library"
+      ],
+      "frame_id": "3047:21237",
+      "name": "Content Library",
+      "page_id": "page:content-library:3047:21237",
+      "query_ids": [
+        "query:GET:/api/v1/real-estate-professional/content:3047:21237",
+        "query:GET:/api/v1/real-estate-professional/content-library/search:3047:21237",
+        "query:GET:/api/v1/real-estate-professional/auth/logout:3047:21237",
+        "query:GET:/api/v1/health:3047:21237",
+        "query:GET:/api/v1/metrics:3047:21237",
+        "query:GET:/api/v1/real-estate-professional/ultimate-mind/ai-credits:3047:21237"
+      ],
+      "route_path": "content-library",
+      "section_node_ids": [
+        "3047:21447",
+        "3047:21238",
+        "3361:5525",
+        "3047:21248",
+        "3047:21439",
+        "3047:21857",
+        "3047:21251",
+        "3047:21332",
+        "3047:21253",
+        "3047:21443"
+      ]
+    }
+  },
+  "queries": {
+    "query:GET:/api/v1/health:3047:21237": {
+      "evidence": [
+        {
+          "detail": "FieldContract read operation",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/health",
+          "source": "api"
+        }
+      ],
+      "method": "GET",
+      "page_id": "page:content-library:3047:21237",
+      "path": "/api/v1/health",
+      "query_id": "query:GET:/api/v1/health:3047:21237"
+    },
+    "query:GET:/api/v1/metrics:3047:21237": {
+      "evidence": [
+        {
+          "detail": "FieldContract read operation",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/metrics",
+          "source": "api"
+        }
+      ],
+      "method": "GET",
+      "page_id": "page:content-library:3047:21237",
+      "path": "/api/v1/metrics",
+      "query_id": "query:GET:/api/v1/metrics:3047:21237"
+    },
+    "query:GET:/api/v1/real-estate-professional/auth/logout:3047:21237": {
+      "evidence": [
+        {
+          "detail": "FieldContract read operation",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/real-estate-professional/auth/logout",
+          "source": "api"
+        }
+      ],
+      "method": "GET",
+      "page_id": "page:content-library:3047:21237",
+      "path": "/api/v1/real-estate-professional/auth/logout",
+      "query_id": "query:GET:/api/v1/real-estate-professional/auth/logout:3047:21237"
+    },
+    "query:GET:/api/v1/real-estate-professional/content-library/search:3047:21237": {
+      "evidence": [
+        {
+          "detail": "FieldContract read operation",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/real-estate-professional/content-library/search",
+          "source": "api"
+        }
+      ],
+      "method": "GET",
+      "page_id": "page:content-library:3047:21237",
+      "path": "/api/v1/real-estate-professional/content-library/search",
+      "query_id": "query:GET:/api/v1/real-estate-professional/content-library/search:3047:21237"
+    },
+    "query:GET:/api/v1/real-estate-professional/content:3047:21237": {
+      "evidence": [
+        {
+          "detail": "FieldContract read operation",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/real-estate-professional/content",
+          "source": "api"
+        }
+      ],
+      "method": "GET",
+      "page_id": "page:content-library:3047:21237",
+      "path": "/api/v1/real-estate-professional/content",
+      "query_id": "query:GET:/api/v1/real-estate-professional/content:3047:21237"
+    },
+    "query:GET:/api/v1/real-estate-professional/ultimate-mind/ai-credits:3047:21237": {
+      "evidence": [
+        {
+          "detail": "FieldContract read operation",
+          "frame_id": "3047:21237",
+          "operation": "GET /api/v1/real-estate-professional/ultimate-mind/ai-credits",
+          "source": "api"
+        }
+      ],
+      "method": "GET",
+      "page_id": "page:content-library:3047:21237",
+      "path": "/api/v1/real-estate-professional/ultimate-mind/ai-credits",
+      "query_id": "query:GET:/api/v1/real-estate-professional/ultimate-mind/ai-credits:3047:21237"
+    }
+  },
+  "routes": {
+    "route:content-library": {
+      "evidence": [
+        {
+          "detail": "ScreenEntry.route",
+          "frame_id": "3047:21237",
+          "source": "route_registry"
+        }
+      ],
+      "page_id": "page:content-library:3047:21237",
+      "path": "content-library",
+      "route_id": "route:content-library"
+    }
+  },
+  "runtime_states": [
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/content",
+          "source": "api"
+        }
+      ],
+      "kind": "loading",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/content",
+          "source": "api"
+        }
+      ],
+      "kind": "empty",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/content",
+          "source": "api"
+        }
+      ],
+      "kind": "error",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/content",
+          "source": "api"
+        }
+      ],
+      "kind": "success",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/content-library/search",
+          "source": "api"
+        }
+      ],
+      "kind": "loading",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content-library-search"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/content-library/search",
+          "source": "api"
+        }
+      ],
+      "kind": "empty",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content-library-search"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/content-library/search",
+          "source": "api"
+        }
+      ],
+      "kind": "error",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content-library-search"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/content-library/search",
+          "source": "api"
+        }
+      ],
+      "kind": "success",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content-library-search"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/auth/logout",
+          "source": "api"
+        }
+      ],
+      "kind": "loading",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-auth-logout"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/auth/logout",
+          "source": "api"
+        }
+      ],
+      "kind": "empty",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-auth-logout"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/auth/logout",
+          "source": "api"
+        }
+      ],
+      "kind": "error",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-auth-logout"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/auth/logout",
+          "source": "api"
+        }
+      ],
+      "kind": "success",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-auth-logout"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/health",
+          "source": "api"
+        }
+      ],
+      "kind": "loading",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-health"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/health",
+          "source": "api"
+        }
+      ],
+      "kind": "empty",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-health"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/health",
+          "source": "api"
+        }
+      ],
+      "kind": "error",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-health"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/health",
+          "source": "api"
+        }
+      ],
+      "kind": "success",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-health"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/metrics",
+          "source": "api"
+        }
+      ],
+      "kind": "loading",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-metrics"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/metrics",
+          "source": "api"
+        }
+      ],
+      "kind": "empty",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-metrics"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/metrics",
+          "source": "api"
+        }
+      ],
+      "kind": "error",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-metrics"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/metrics",
+          "source": "api"
+        }
+      ],
+      "kind": "success",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-metrics"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/ultimate-mind/ai-credits",
+          "source": "api"
+        }
+      ],
+      "kind": "loading",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-ultimate-mind-ai-credits"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/ultimate-mind/ai-credits",
+          "source": "api"
+        }
+      ],
+      "kind": "empty",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-ultimate-mind-ai-credits"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/ultimate-mind/ai-credits",
+          "source": "api"
+        }
+      ],
+      "kind": "error",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-ultimate-mind-ai-credits"
+    },
+    {
+      "evidence": [
+        {
+          "detail": "Standard collection runtime state",
+          "operation": "GET /api/v1/real-estate-professional/ultimate-mind/ai-credits",
+          "source": "api"
+        }
+      ],
+      "kind": "success",
+      "owner_id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-ultimate-mind-ai-credits"
+    }
+  ],
+  "shell": null,
+  "visual_authority": "figma_screen_spec",
+  "workflows": {}
+}

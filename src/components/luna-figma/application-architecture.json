@@ -1,0 +1,155 @@
+{
+  "adapter": "react",
+  "modules": [
+    {
+      "evidence": "application_ir.features",
+      "id": "feature:content-library",
+      "kind": "feature",
+      "ownership": "application",
+      "page_ids": [
+        "page:content-library:3047:21237"
+      ],
+      "path": "src/features/content-library"
+    },
+    {
+      "evidence": "application_ir.collections",
+      "hook": "useCollectionPageContentLibrary304721237ApiV1RealEstatePrCollection",
+      "id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content",
+      "kind": "collection",
+      "ownership": "application",
+      "path": "src/features/collections/collection-page-content-library-3047-21237-api-v1-real-estate-pr",
+      "supports_variable_cardinality": true
+    },
+    {
+      "evidence": "application_ir.collections",
+      "hook": "useCollectionPageContentLibrary304721237ApiV1RealEstatePrCollection",
+      "id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-content-library-search",
+      "kind": "collection",
+      "ownership": "application",
+      "path": "src/features/collections/collection-page-content-library-3047-21237-api-v1-real-estate-pr",
+      "supports_variable_cardinality": true
+    },
+    {
+      "evidence": "application_ir.collections",
+      "hook": "useCollectionPageContentLibrary304721237ApiV1RealEstatePrCollection",
+      "id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-auth-logout",
+      "kind": "collection",
+      "ownership": "application",
+      "path": "src/features/collections/collection-page-content-library-3047-21237-api-v1-real-estate-pr",
+      "supports_variable_cardinality": true
+    },
+    {
+      "evidence": "application_ir.collections",
+      "hook": "useCollectionPageContentLibrary304721237ApiV1HealthCollection",
+      "id": "collection:page:content-library:3047:21237:api-v1-health",
+      "kind": "collection",
+      "ownership": "application",
+      "path": "src/features/collections/collection-page-content-library-3047-21237-api-v1-health",
+      "supports_variable_cardinality": true
+    },
+    {
+      "evidence": "application_ir.collections",
+      "hook": "useCollectionPageContentLibrary304721237ApiV1MetricsCollection",
+      "id": "collection:page:content-library:3047:21237:api-v1-metrics",
+      "kind": "collection",
+      "ownership": "application",
+      "path": "src/features/collections/collection-page-content-library-3047-21237-api-v1-metrics",
+      "supports_variable_cardinality": true
+    },
+    {
+      "evidence": "application_ir.collections",
+      "hook": "useCollectionPageContentLibrary304721237ApiV1RealEstatePrCollection",
+      "id": "collection:page:content-library:3047:21237:api-v1-real-estate-professional-ultimate-mind-ai-credits",
+      "kind": "collection",
+      "ownership": "application",
+      "path": "src/features/collections/collection-page-content-library-3047-21237-api-v1-real-estate-pr",
+      "supports_variable_cardinality": true
+    },
+    {
+      "api_path": "/api/v1/real-estate-professional/content",
+      "evidence": "application_ir.queries",
+      "id": "query:GET:/api/v1/real-estate-professional/content:3047:21237",
+      "kind": "query",
+      "method": "GET",
+      "ownership": "application",
+      "path": "src/api/api-v1-real-estate-professional-content"
+    },
+    {
+      "api_path": "/api/v1/real-estate-professional/content-library/search",
+      "evidence": "application_ir.queries",
+      "id": "query:GET:/api/v1/real-estate-professional/content-library/search:3047:21237",
+      "kind": "query",
+      "method": "GET",
+      "ownership": "application",
+      "path": "src/api/api-v1-real-estate-professional-content-library-search"
+    },
+    {
+      "api_path": "/api/v1/real-estate-professional/auth/logout",
+      "evidence": "application_ir.queries",
+      "id": "query:GET:/api/v1/real-estate-professional/auth/logout:3047:21237",
+      "kind": "query",
+      "method": "GET",
+      "ownership": "application",
+      "path": "src/api/api-v1-real-estate-professional-auth-logout"
+    },
+    {
+      "api_path": "/api/v1/health",
+      "evidence": "application_ir.queries",
+      "id": "query:GET:/api/v1/health:3047:21237",
+      "kind": "query",
+      "method": "GET",
+      "ownership": "application",
+      "path": "src/api/api-v1-health"
+    },
+    {
+      "api_path": "/api/v1/metrics",
+      "evidence": "application_ir.queries",
+      "id": "query:GET:/api/v1/metrics:3047:21237",
+      "kind": "query",
+      "method": "GET",
+      "ownership": "application",
+      "path": "src/api/api-v1-metrics"
+    },
+    {
+      "api_path": "/api/v1/real-estate-professional/ultimate-mind/ai-credits",
+      "evidence": "application_ir.queries",
+      "id": "query:GET:/api/v1/real-estate-professional/ultimate-mind/ai-credits:3047:21237",
+      "kind": "query",
+      "method": "GET",
+      "ownership": "application",
+      "path": "src/api/api-v1-real-estate-professional-ultimate-mind-ai-credits"
+    }
+  ],
+  "notes": [
+    "Visual luna-figma files remain Figma-owned.",
+    "Application modules attach state to semantic owners (page/feature/form/collection/workflow), not a mega-hook.",
+    "Collections authorize 0..N cardinality independent of painted nodes.",
+    "Unresolved form fields stay explicit; do not invent controls."
+  ],
+  "ownership": {
+    "developer_owned": [
+      "feature hooks implementations",
+      "API client wiring",
+      "approved workflow logic"
+    ],
+    "figma_owned": [
+      "components/luna-figma/* owned-layout",
+      "visual geometry classes",
+      "assets"
+    ],
+    "generated_owned": [
+      "application-model.json",
+      "application-ir.json",
+      "architecture plan modules below"
+    ]
+  },
+  "pages": [
+    {
+      "component": "luna-figma page (visual)",
+      "frame_id": "3047:21237",
+      "page_id": "page:content-library:3047:21237",
+      "route": "content-library"
+    }
+  ],
+  "visual_emit": "legacy_artboard_compatible"
+}
